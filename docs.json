@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Mochiii",
-  "description": "An AI coding agent that knows your codebase, in VS Code and in your terminal. These docs describe terminal app 1.6.1 and VS Code extension 1.0.1.",
+  "description": "An AI coding agent that knows your codebase, in VS Code and in your terminal. These docs describe terminal app 1.6.3 and VS Code extension 1.0.1.",
   "colors": {
     "primary": "#C2436B",
     "light": "#F08BB0",
@@ -39,7 +39,7 @@
           "getting-started/install-terminal",
           "getting-started/first-run",
           "getting-started/update-and-uninstall",
-          "getting-started/beta"
+          "getting-started/report-a-problem"
         ]
       },
       {
@@ -114,6 +114,10 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/getting-started/beta",
+      "destination": "/getting-started/report-a-problem"
+    },
     {
       "source": "/getting-started/install",
       "destination": "/getting-started/install-vscode"

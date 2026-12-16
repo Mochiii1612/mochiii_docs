@@ -5,7 +5,7 @@ description: "Auto, Manual and Plan in VS Code, and auto-approve and /plan in th
 
 In VS Code each chat has a mode that decides what Mochiii does without asking: Auto (full access inside the project), Manual (every edit waits for you) or Plan (no edits at all).
 
-*Describes terminal app 1.6.1 and VS Code extension 1.0.1, which works with terminal app 1.6.1 or later.*
+*Describes terminal app 1.6.3 and VS Code extension 1.0.1, which works with terminal app 1.6.1 or later.*
 
 ![The mode menu: Manual, Plan, and Auto, which is selected](/images/screens/vscode-mode-menu.webp)
 
@@ -62,7 +62,12 @@ The terminal app asks before a command and shows each edit as a diff, unless you
 
 - `Ctrl+Space`, or `/auto` (`/auto on`, `/auto off`) where the terminal or the system takes that key.
 - While it is on, a call that would ask runs as if you had pressed `y`, and edits are applied without the review, backups kept.
-- Two still ask: reading a file outside the project, and a command that would run in the project folder itself because no separate working copy could be made.
+- It answers the project's own reading, searching and editing. It still asks before:
+  - any command;
+  - reading or editing a file outside the project;
+  - changing the project's `MOCHIII.md`.
+- In your home folder, or a folder that holds it, it asks about everything.
+- Mochiii's own web tools (`web_search`, `web_fetch`) never ask.
 - It is off every time Mochiii starts. The line above the prompt says `▸▸ auto` while it is on.
 
 ![Auto-approve on: "▸▸ auto" above the prompt and "▸▸ auto-approve on · tools run without asking (ctrl+space)" under it](/images/screens/terminal-auto-approve.webp)
