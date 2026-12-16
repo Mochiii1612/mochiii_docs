@@ -5,7 +5,33 @@ description: "What changed in each release of the Mochiii terminal app and VS Co
 
 What changed in each release that you can see, newest first; the terminal app and the VS Code extension have their own version numbers.
 
-*Describes terminal app 1.6.1 and VS Code extension 1.0.1, which works with terminal app 1.6.1 or later.*
+*Describes terminal app 1.6.3 and VS Code extension 1.0.1, which works with terminal app 1.6.1 or later.*
+
+## Open source — 16 December 2026
+
+Mochiii is open source again, under the Apache License 2.0. The code is on [GitHub](https://github.com/Rav-2007/Mochiii), where issues and contributions are welcome. The next release's npm packages and VS Code extension carry the new licence.
+
+## Terminal app 1.6.3 — 14 December 2026
+
+Chat memory and the code index keep 1.6.2's formats, so there is nothing to do before updating.
+
+- **Editing a long prompt:** `↑` and `↓` move between the rows of a prompt longer than one row; at the first or last row they scroll the chat as before.
+- **Selecting in the prompt:** `Shift` with the arrow keys selects (`Ctrl+Shift` for whole words, `Shift+Home` and `Shift+End` to either end). `Backspace` or `Delete` removes the selection, typing replaces it, `Esc` lets go of it.
+- **Drag, then `Backspace`:** on a Linux desktop (X11, or Wayland with XWayland), words dragged over in the prompt are removed by `Backspace`. The drag still copies with `Ctrl+Shift+C`.
+
+## Terminal app 1.6.2 — 13 December 2026
+
+Chat memory and the code index keep 1.6.1's formats, so there is nothing to do before updating.
+
+- **Auto-approve asks before commands.** `Ctrl+Space` answers the project's own reading, searching and editing, and asks before any command, before reading or editing a file outside the project, and before changing the project's `MOCHIII.md`. In your home folder it asks about everything. See [Modes](/using/modes#the-terminal-app).
+- **Files and pictures in a question:** `@file` attaches a file of the project, some of its lines (`@app/retry.go:40-90`) or a folder's list of names. Paste or drag a PNG, JPEG, GIF or WebP; a model that can't see pictures gets their text, read on your computer.
+- **Going back:** `/rewind` goes back to before an earlier question and puts the files back as they were. `/undo` and `/rewind` also put back what a git command or a package installer changed.
+- **Long chats are summarised, not cut,** by how much the model's context window holds.
+- **Your own instructions, commands and skills:** `MOCHIII.md` for a project's instructions (`/instructions`), slash commands from `.md` files (`/commands`), and `SKILL.md` skills (`/skills add <github link>`, `/skills import --mine`).
+- **Long tasks** can search this project's earlier long tasks, offer to save what worked as a skill, and a task cut off by a crash or shutdown is offered for resuming.
+- **Headless runs for scripts and CI:** `mochiii -p "…" --output json` or `stream-json`, with `--max-tokens` and `--max-usd`; a run that did not finish never exits 0.
+- **Scheduled jobs:** `mochiii jobs` runs a question on a schedule through systemd, launchd or Windows Task Scheduler.
+- **Providers:** a backup provider (`/connect backup`), clearer failures (a refused key, a rate limit, a free plan's daily limit), Gemini 3 with tools, and web search without a key.
 
 ## VS Code extension 1.0.1 — 22 November 2026
 

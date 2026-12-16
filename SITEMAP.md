@@ -22,7 +22,7 @@ The version line on every page: `VR:69-70`, `VP:5-6`, `RN:8`.
 | `getting-started/install-terminal` | `R:45-59,237-253`; `REF:32-37,101-111,128-133`; `npm/mochiii/platform.js:72` |
 | `getting-started/first-run` | `REF:101-111,115-117,281-286,663-669,776-779`; `RN:27-28`; `clients/tui/main.go:40-41`; `VR:28-36,56-61`; `VC:42-43`; `CP:4256`; run (index offer, first screen, panel) |
 | `getting-started/update-and-uninstall` | `R:84-102`; `REF:35-37,92-99`; `VC:11-18`; `VR:69-72`; `RN:102-118` |
-| `getting-started/beta` | `VR:63-79`; `REF:1730-1744`; `RN:116-117`; `VP:133-259` (Show Daemon Log) |
+| `getting-started/report-a-problem` | `VR:63-79`; `REF:1730-1744`; `RN:116-117`; `VP:133-259` (Show Daemon Log) |
 
 ## Models
 
